@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Idea Generator</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Chatbot with Iframe">
+ 
+  <link rel="stylesheet" href="./chatbot.css">
+  <link rel="stylesheet" href="./app.css">
+
+  <script type="importmap">
+    {
+      "imports": {
+        "react": "https://cdn.skypack.dev/-/react@v17.0.1-yH0aYV1FOvoIPeKBbHxg/dist=es2019,mode=imports/optimized/react.js",
+        "react-dom": "https://cdn.skypack.dev/-/react-dom@v17.0.1-oZ1BXZ5opQ1DbTh7nu9r/dist=es2019,mode=imports/optimized/react-dom.js",
+        "marked": "https://cdn.jsdelivr.net/npm/marked/lib/marked.esm.js"
+      }
+    }
+  </script>
+</head>
+<body>  
+  <div id="root"></div> 
+  <script src="https://cdn.skypack.dev/-/react@v17.0.1-yH0aYV1FOvoIPeKBbHxg/dist=es2019,mode=imports/optimized/react.js" crossorigin type="module"></script>
+  <script src="https://cdn.skypack.dev/-/react-dom@v17.0.1-oZ1BXZ5opQ1DbTh7nu9r/dist=es2019,mode=imports/optimized/react-dom.js" crossorigin type="module"></script>
+ 
+
+  <script src="./bundless.sucrase.min.js" type="module"></script>
+  <script src="./app.jsx" type="text/babel"></script>
+</body>
+</html> 
